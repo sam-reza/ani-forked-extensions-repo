@@ -58,6 +58,12 @@ SOURCE_MAP = {
     ],
     "eu.kanade.tachiyomi.animeextension.all.fanush": [
         {"name": "Fanush", "lang": "all", "id": "5181466391484419852", "baseUrl": "http://103.132.95.221:8096"}
+    ],
+    "eu.kanade.tachiyomi.animeextension.all.livesports": [
+        {"name": "Live Sports", "lang": "all", "id": "8246513271928475192", "baseUrl": "http://10.20.30.40"}
+    ],
+    "eu.kanade.tachiyomi.animeextension.all.bdixlivetv": [
+        {"name": "BDIX Live TV", "lang": "all", "id": "4519283712345678910", "baseUrl": "http://172.16.29.28"}
     ]
 }
 
@@ -119,6 +125,10 @@ def generate():
                 name = "Aniyomi: Udvash"
             elif "fmftp" in pkg:
                 name = "Aniyomi: FM FTP"
+            elif "livesports" in pkg:
+                name = "Aniyomi: Live Sports"
+            elif "bdixlivetv" in pkg:
+                name = "Aniyomi: BDIX Live TV"
             else:
                 name = pkg
             
