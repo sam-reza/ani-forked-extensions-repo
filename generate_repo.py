@@ -3,70 +3,70 @@ import os
 import hashlib
 import sys
 
-# Definitive Source IDs as STRINGS
+# Definitive Source IDs as INTEGERS (Longs)
 SOURCE_MAP = {
     "eu.kanade.tachiyomi.animeextension.all.dhakaflix2": [
-        {"name": "DhakaFlix (Hindi & South Indian)", "lang": "all", "id": "5181466391484419941", "baseUrl": "http://172.16.50.14"},
-        {"name": "DhakaFlix (TV & Web Series)", "lang": "all", "id": "5181466391484419942", "baseUrl": "http://172.16.50.12"},
-        {"name": "DhakaFlix (Anime & Documentary)", "lang": "all", "id": "5181466391484419943", "baseUrl": "http://172.16.50.9"},
-        {"name": "DhakaFlix (English & International)", "lang": "all", "id": "5181466391484419944", "baseUrl": "http://172.16.50.7"}
+        {"name": "DhakaFlix (Hindi & South Indian)", "lang": "all", "id": 5181466391484419941, "baseUrl": "http://172.16.50.14"},
+        {"name": "DhakaFlix (TV & Web Series)", "lang": "all", "id": 5181466391484419942, "baseUrl": "http://172.16.50.12"},
+        {"name": "DhakaFlix (Anime & Documentary)", "lang": "all", "id": 5181466391484419943, "baseUrl": "http://172.16.50.9"},
+        {"name": "DhakaFlix (English & International)", "lang": "all", "id": 5181466391484419944, "baseUrl": "http://172.16.50.7"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.dhakaflix": [
-        {"name": "DhakaFlix", "lang": "all", "id": "5181466391484419841", "baseUrl": "http://172.16.50.9"}
+        {"name": "DhakaFlix", "lang": "all", "id": 5181466391484419841, "baseUrl": "http://172.16.50.9"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.dflix": [
-        {"name": "Dflix", "lang": "all", "id": "5181466391484419844", "baseUrl": "https://dflix.discoveryftp.net"}
+        {"name": "Dflix", "lang": "all", "id": 5181466391484419844, "baseUrl": "https://dflix.discoveryftp.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.dflixbackup": [
-        {"name": "Dflix backup", "lang": "all", "id": "5181466391484419844", "baseUrl": "https://dflix.discoveryftp.net"}
+        {"name": "Dflix backup", "lang": "all", "id": 5181466391484419844, "baseUrl": "https://dflix.discoveryftp.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.ftpbd": [
-        {"name": "FtpBd", "lang": "all", "id": "23418800222257732", "baseUrl": "https://server3.ftpbd.net"}
+        {"name": "FtpBd", "lang": "all", "id": 23418800222257732, "baseUrl": "https://server3.ftpbd.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.amaderftp": [
-        {"name": "Amader FTP", "lang": "all", "id": "84769302158234567", "baseUrl": "http://amaderftp.net:8096"}
+        {"name": "Amader FTP", "lang": "all", "id": 84769302158234567, "baseUrl": "http://amaderftp.net:8096"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.iccftp": [
-        {"name": "IccFtp", "lang": "all", "id": "84726193058274619", "baseUrl": "http://10.16.100.244"}
+        {"name": "IccFtp", "lang": "all", "id": 84726193058274619, "baseUrl": "http://10.16.100.244"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.cineplexbd": [
-        {"name": "Cineplex BD", "lang": "all", "id": "5181466391484419848", "baseUrl": "http://cineplexbd.net"}
+        {"name": "Cineplex BD", "lang": "all", "id": 5181466391484419848, "baseUrl": "http://cineplexbd.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.jellyfinbijoy": [
-        {"name": "Jellyfin Bijoy", "lang": "all", "id": "73658291047123456", "baseUrl": "http://10.20.30.50"}
+        {"name": "Jellyfin Bijoy", "lang": "all", "id": 73658291047123456, "baseUrl": "http://10.20.30.50"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.roarzone": [
-        {"name": "RoarZone", "lang": "all", "id": "84769302158234568", "baseUrl": "http://10.16.100.200"}
+        {"name": "RoarZone", "lang": "all", "id": 84769302158234568, "baseUrl": "http://10.16.100.200"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.basplay": [
-        {"name": "Bas play", "lang": "all", "id": "5181466391484419847", "baseUrl": "http://103.87.212.46"}
+        {"name": "Bas play", "lang": "all", "id": 5181466391484419847, "baseUrl": "http://103.87.212.46"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.nagordola": [
-        {"name": "Nagordola", "lang": "all", "id": "5181466391484419845", "baseUrl": "https://cdn.nagordola.com.bd"}
+        {"name": "Nagordola", "lang": "all", "id": 5181466391484419845, "baseUrl": "https://cdn.nagordola.com.bd"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.udvash": [
-        {"name": "Udvash", "lang": "all", "id": "5181466391484419846", "baseUrl": "https://online.udvash-unmesh.com"}
+        {"name": "Udvash", "lang": "all", "id": 5181466391484419846, "baseUrl": "https://online.udvash-unmesh.com"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.fmftp": [
-        {"name": "FM FTP", "lang": "all", "id": "7214566391484419847", "baseUrl": "https://fmftp.net"}
+        {"name": "FM FTP", "lang": "all", "id": 7214566391484419847, "baseUrl": "https://fmftp.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.en.animekai": [
-        {"name": "AnimeKai", "lang": "en", "id": "4567890123456", "baseUrl": "https://animekai.to"}
+        {"name": "AnimeKai", "lang": "en", "id": 4567890123456, "baseUrl": "https://animekai.to"}
     ],
     "eu.kanade.tachiyomi.animeextension.en.toonworld4all": [
-        {"name": "ToonWorld4All", "lang": "en", "id": "5181466391484419850", "baseUrl": "https://toonworld4all.me"}
+        {"name": "ToonWorld4All", "lang": "en", "id": 5181466391484419850, "baseUrl": "https://toonworld4all.me"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.infomedia": [
-        {"name": "InfoMedia", "lang": "all", "id": "3615736726452648083", "baseUrl": "http://103.225.94.27/mediaserver"}
+        {"name": "InfoMedia", "lang": "all", "id": 3615736726452648083, "baseUrl": "http://103.225.94.27/mediaserver"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.fanush": [
-        {"name": "Fanush", "lang": "all", "id": "5181466391484419852", "baseUrl": "http://103.132.95.221:8096"}
+        {"name": "Fanush", "lang": "all", "id": 5181466391484419852, "baseUrl": "http://103.132.95.221:8096"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.livesports": [
-        {"name": "Live Sports", "lang": "all", "id": "8246513271928475192", "baseUrl": "http://10.20.30.40"}
+        {"name": "Live Sports", "lang": "all", "id": 8246513271928475192, "baseUrl": "http://10.20.30.40"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.bdixlivetv": [
-        {"name": "BDIX Live TV", "lang": "all", "id": "4519283712345678910", "baseUrl": "http://172.16.29.28"}
+        {"name": "BDIX Live TV", "lang": "all", "id": 4519283712345678910, "baseUrl": "http://172.16.29.28"}
     ]
 }
 
