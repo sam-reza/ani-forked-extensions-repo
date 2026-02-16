@@ -6,7 +6,10 @@ import sys
 # Definitive Source IDs as STRINGS
 SOURCE_MAP = {
     "eu.kanade.tachiyomi.animeextension.all.dhakaflix2": [
-        {"name": "DhakaFlix 2", "lang": "all", "id": "5181466391484419841", "baseUrl": "http://172.16.50.9"}
+        {"name": "DhakaFlix (Hindi & South Indian)", "lang": "all", "id": "5181466391484419941", "baseUrl": "http://172.16.50.14"},
+        {"name": "DhakaFlix (TV & Web Series)", "lang": "all", "id": "5181466391484419942", "baseUrl": "http://172.16.50.12"},
+        {"name": "DhakaFlix (Anime & Documentary)", "lang": "all", "id": "5181466391484419943", "baseUrl": "http://172.16.50.9"},
+        {"name": "DhakaFlix (English & International)", "lang": "all", "id": "5181466391484419944", "baseUrl": "http://172.16.50.7"}
     ],
     "eu.kanade.tachiyomi.animeextension.all.dhakaflix": [
         {"name": "DhakaFlix", "lang": "all", "id": "5181466391484419841", "baseUrl": "http://172.16.50.9"}
