@@ -44,10 +44,13 @@ SOURCE_MAP = {
     "eu.kanade.tachiyomi.animeextension.all.nagordola": [
         {"name": "Nagordola", "lang": "all", "id": 5181466391484419845, "baseUrl": "https://cdn.nagordola.com.bd"}
     ],
-    "eu.kanade.tachiyomi.animeextension.all.udvash": [
-        {"name": "Udvash", "lang": "all", "id": 5181466391484419846, "baseUrl": "https://online.udvash-unmesh.com"}
+    \"eu.kanade.tachiyomi.animeextension.all.udvash\": [
+        {\"name\": \"Udvash\", \"lang\": \"all\", \"id\": 5181466391484419846, \"baseUrl\": \"https://online.udvash-unmesh.com\"}
     ],
-    "eu.kanade.tachiyomi.animeextension.all.fmftp": [
+    \"eu.kanade.tachiyomi.animeextension.all.nepu\": [
+        {\"name\": \"Nepu\", \"lang\": \"all\", \"id\": 5181466391484419855, \"baseUrl\": \"https://nepu.to\"}
+    ],
+    \"eu.kanade.tachiyomi.animeextension.all.fmftp\": [
         {"name": "FM FTP", "lang": "all", "id": 7214566391484419847, "baseUrl": "https://fmftp.net"}
     ],
     "eu.kanade.tachiyomi.animeextension.en.animekai": [
@@ -124,9 +127,11 @@ def generate():
                 name = "Aniyomi: Bas Play"
             elif "nagordola" in pkg:
                 name = "Aniyomi: Nagordola"
-            elif "udvash" in pkg:
-                name = "Aniyomi: Udvash"
-            elif "fmftp" in pkg:
+            elif \"udvash\" in pkg:
+                name = \"Aniyomi: Udvash\"
+            elif \"nepu\" in pkg:
+                name = \"Aniyomi: Nepu\"
+            elif \"fmftp\" in pkg:
                 name = "Aniyomi: FM FTP"
             elif "livesports" in pkg:
                 name = "Aniyomi: Live Sports"
