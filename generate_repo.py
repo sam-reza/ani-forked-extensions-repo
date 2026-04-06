@@ -53,9 +53,6 @@ SOURCE_MAP = {
     "eu.kanade.tachiyomi.animeextension.all.fmftp": [
         {"name": "FM FTP", "lang": "all", "id": 7214566391484419847, "baseUrl": "https://fmftp.net"}
     ],
-    "eu.kanade.tachiyomi.animeextension.en.animekai": [
-        {"name": "AnimeKai", "lang": "en", "id": 4567890123456, "baseUrl": "https://animekai.to"}
-    ],
     "eu.kanade.tachiyomi.animeextension.en.toonworld4all": [
         {"name": "ToonWorld4All", "lang": "en", "id": 5181466391484419850, "baseUrl": "https://toonworld4all.me"}
     ],
