@@ -67,6 +67,9 @@ SOURCE_MAP = {
     ],
     "eu.kanade.tachiyomi.animeextension.all.bdixlivetv": [
         {"name": "BDIX Live TV", "lang": "all", "id": 4519283712345678910, "baseUrl": "http://172.16.29.28"}
+    ],
+    "eu.kanade.tachiyomi.animeextension.all.mangolivetv": [
+        {"name": "Mango Live TV", "lang": "all", "id": 8519283712345678910, "baseUrl": "http://10.114.130.254"}
     ]
 }
 
@@ -134,6 +137,8 @@ def generate():
                 name = "Aniyomi: Live Sports"
             elif "bdixlivetv" in pkg:
                 name = "Aniyomi: BDIX Live TV"
+            elif "mangolivetv" in pkg:
+                name = "Aniyomi: Mango Live TV"
             else:
                 name = pkg
             
