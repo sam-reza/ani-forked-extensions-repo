@@ -121,6 +121,8 @@ def generate():
                 name = "Aniyomi: Cineplex BD"
             elif "jellyfinbijoy" in pkg:
                 name = "Aniyomi: Bijoy"
+            elif "roarzonetv" in pkg:
+                name = "Aniyomi: Roar zone tv"
             elif "roarzone" in pkg:
                 name = "Aniyomi: RoarZone"
             elif "basplay" in pkg:
