@@ -70,6 +70,9 @@ SOURCE_MAP = {
     ],
     "eu.kanade.tachiyomi.animeextension.all.mangolivetv": [
         {"name": "Mango Live TV", "lang": "all", "id": 8519283712345678910, "baseUrl": "http://10.114.130.254"}
+    ],
+    "eu.kanade.tachiyomi.animeextension.all.moviebox": [
+        {"name": "MovieBox", "lang": "all", "id": 3508466391484419848, "baseUrl": "https://moviebox.ph"}
     ]
 }
 
