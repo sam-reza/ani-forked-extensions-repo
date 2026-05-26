@@ -35,6 +35,9 @@ SOURCE_MAP = {
     "eu.kanade.tachiyomi.animeextension.all.jellyfinbijoy": [
         {"name": "Jellyfin Bijoy", "lang": "all", "id": 73658291047123456, "baseUrl": "http://10.20.30.50"}
     ],
+    "eu.kanade.tachiyomi.animeextension.all.agnisys": [
+        {"name": "AgniSYS", "lang": "all", "id": 84759302158234567, "baseUrl": "http://182.252.81.180:8096"}
+    ],
     "eu.kanade.tachiyomi.animeextension.all.roarzone": [
         {"name": "RoarZone", "lang": "all", "id": 84769302158234568, "baseUrl": "http://10.16.100.200"}
     ],
@@ -124,6 +127,8 @@ def generate():
                 name = "Aniyomi: Cineplex BD"
             elif "jellyfinbijoy" in pkg:
                 name = "Aniyomi: Bijoy"
+            elif "agnisys" in pkg:
+                name = "Aniyomi: AgniSYS"
             elif "roarzonetv" in pkg:
                 name = "Aniyomi: Roar zone tv"
             elif "roarzone" in pkg:
