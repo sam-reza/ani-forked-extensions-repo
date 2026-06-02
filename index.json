@@ -87,24 +87,19 @@
   {
     "name": "Aniyomi: Dflix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.dflix",
-    "apk": "eu.kanade.tachiyomi.animeextension.all.dflix-v14.1054-c1054.apk",
+    "apk": "aniyomi-all.dflix-v14.1053.apk",
     "lang": "all",
-    "code": 1054,
-    "version": "14.1054",
+    "code": 1053,
+    "version": "14.1053",
     "nsfw": 0,
-    "hasReadme": 0,
-    "hasChangelog": 0,
-    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.dflix.png",
     "sources": [
       {
         "name": "Dflix",
         "lang": "all",
-        "id": 5181466391484419844,
+        "id": "5181466391484419844",
         "baseUrl": "https://dflix.discoveryftp.net"
       }
-    ],
-    "size": 280533,
-    "sha256": "95c2885aa87428ae7e6026d12d863c46e90789660a00490e3f0c5362f0fe124c"
+    ]
   },
   {
     "name": "Aniyomi: Dflix backup",
