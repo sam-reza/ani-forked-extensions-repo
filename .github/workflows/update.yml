@@ -6,6 +6,8 @@ on:
       - main
   workflow_dispatch:
 
+# Serialize runs so they never push concurrently.
+# cancel-in-progress: false means queued runs wait their turn.
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
@@ -17,9 +19,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout code
+      - name: Checkout latest main
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
+          # Always start from the very latest commit so we never push behind
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python
@@ -34,10 +38,9 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet index.min.json repo.json && exit 0
-          git stash
-          git pull --rebase origin main
-          git stash pop
           git add index.min.json repo.json
+          # Exit cleanly if nothing actually changed
+          git diff --staged --quiet && exit 0
           git commit -m "chore: update repo index"
-          git push
+          # force-with-lease is safe: only pushes if remote matches our base
+          git push --force-with-lease
