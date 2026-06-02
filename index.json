@@ -1,0 +1,450 @@
+[
+  {
+    "name": "Aniyomi: AgniSYS",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.agnisys",
+    "apk": "aniyomi-all.agnisys-v14.11005.apk",
+    "lang": "all",
+    "code": 11005,
+    "version": "14.11005",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "AgniSYS",
+        "lang": "all",
+        "id": "84759302158234567",
+        "baseUrl": "http://182.252.81.180:8096"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Amader FTP",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.amaderftp",
+    "apk": "aniyomi-all.amaderftp-v14.1013.apk",
+    "lang": "all",
+    "code": 1013,
+    "version": "14.1013",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Amader FTP",
+        "lang": "all",
+        "id": "84769302158234567",
+        "baseUrl": "http://amaderftp.net:8096"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Bas play",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.basplay",
+    "apk": "aniyomi-all.basplay-v14.1435.apk",
+    "lang": "all",
+    "code": 1435,
+    "version": "14.1435",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Bas play",
+        "lang": "all",
+        "id": "5181466391484419847",
+        "baseUrl": "http://103.87.212.46"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: BDIX Live TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.bdixlivetv",
+    "apk": "aniyomi-all.bdixlivetv-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "BDIX Live TV",
+        "lang": "all",
+        "id": "4519283712345678910",
+        "baseUrl": "http://172.16.29.28"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Cineplexbd",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.cineplexbd",
+    "apk": "aniyomi-all.cineplexbd-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Cineplex BD",
+        "lang": "all",
+        "id": "5181466391484419848",
+        "baseUrl": "http://cineplexbd.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Dflix",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.dflix",
+    "apk": "eu.kanade.tachiyomi.animeextension.all.dflix-v14.1054-c1054.apk",
+    "lang": "all",
+    "code": 1054,
+    "version": "14.1054",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.dflix.png",
+    "sources": [
+      {
+        "name": "Dflix",
+        "lang": "all",
+        "id": 5181466391484419844,
+        "baseUrl": "https://dflix.discoveryftp.net"
+      }
+    ],
+    "size": 280533,
+    "sha256": "95c2885aa87428ae7e6026d12d863c46e90789660a00490e3f0c5362f0fe124c"
+  },
+  {
+    "name": "Aniyomi: Dflix backup",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.dflixbackup",
+    "apk": "eu.kanade.tachiyomi.animeextension.all.dflixbackup-v14.187-c187.apk",
+    "lang": "all",
+    "code": 187,
+    "version": "14.187",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.dflixbackup.png",
+    "sources": [
+      {
+        "name": "Dflix backup",
+        "lang": "all",
+        "id": 5181466391484419844,
+        "baseUrl": "https://dflix.discoveryftp.net"
+      }
+    ],
+    "size": 132037,
+    "sha256": "5b7cce46ece9b94ed79672a2b6f20ac711c311dc4803f8434842f27ae58bba33"
+  },
+  {
+    "name": "Aniyomi: Dhakadev",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.dhakaflix",
+    "apk": "eu.kanade.tachiyomi.animeextension.all.dhakaflix-v14.1273-c1273.apk",
+    "lang": "all",
+    "code": 1273,
+    "version": "14.1273",
+    "nsfw": 0,
+    "hasReadme": 0,
+    "hasChangelog": 0,
+    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.dhakaflix.png",
+    "sources": [
+      {
+        "name": "DhakaFlix",
+        "lang": "all",
+        "id": 5181466391484419841,
+        "baseUrl": "http://172.16.50.9"
+      }
+    ],
+    "size": 127941,
+    "sha256": "4549fac236446044f0d4eec3d58b125f2800f99622e3378b625e848c725bbeb0"
+  },
+  {
+    "name": "Aniyomi: DhakaFlix 2",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.dhakaflix2",
+    "apk": "aniyomi-all.dhakaflix2-v14.1220.apk",
+    "lang": "all",
+    "code": 1220,
+    "version": "14.1220",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "DhakaFlix (Hindi & South Indian)",
+        "lang": "all",
+        "id": "5181466391484419941",
+        "baseUrl": "http://172.16.50.14"
+      },
+      {
+        "name": "DhakaFlix (TV & Web Series)",
+        "lang": "all",
+        "id": "5181466391484419942",
+        "baseUrl": "http://172.16.50.12"
+      },
+      {
+        "name": "DhakaFlix (Anime & Documentary)",
+        "lang": "all",
+        "id": "5181466391484419943",
+        "baseUrl": "http://172.16.50.9"
+      },
+      {
+        "name": "DhakaFlix (English & International)",
+        "lang": "all",
+        "id": "5181466391484419944",
+        "baseUrl": "http://172.16.50.7"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Fanush",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.fanush",
+    "apk": "aniyomi-all.fanush-v14.1013.apk",
+    "lang": "all",
+    "code": 1013,
+    "version": "14.1013",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Fanush",
+        "lang": "all",
+        "id": "5181466391484419852",
+        "baseUrl": "http://103.132.95.221:8096"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: FM FTP",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.fmftp",
+    "apk": "aniyomi-all.fmftp-v14.1010.apk",
+    "lang": "all",
+    "code": 1010,
+    "version": "14.1010",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "FM FTP",
+        "lang": "all",
+        "id": "7214566391484419847",
+        "baseUrl": "https://fmftp.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: FtpBd",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.ftpbd",
+    "apk": "aniyomi-all.ftpbd-v14.1351.apk",
+    "lang": "all",
+    "code": 1351,
+    "version": "14.1351",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "FTPBD (Movies)",
+        "lang": "all",
+        "id": "23418800222257732",
+        "baseUrl": "https://server3.ftpbd.net"
+      },
+      {
+        "name": "FTPBD (English)",
+        "lang": "all",
+        "id": "23417700710629956",
+        "baseUrl": "http://server2.ftpbd.net"
+      },
+      {
+        "name": "FTPBD (Anime)",
+        "lang": "all",
+        "id": "23420999245513284",
+        "baseUrl": "https://server5.ftpbd.net"
+      },
+      {
+        "name": "FTPBD (Series & Tutorial)",
+        "lang": "all",
+        "id": "23419899733885508",
+        "baseUrl": "http://server4.ftpbd.net"
+      },
+      {
+        "name": "FTPBD (Sports)",
+        "lang": "all",
+        "id": "23423198268768836",
+        "baseUrl": "https://server7.ftpbd.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: ICC FTP",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.iccftp",
+    "apk": "aniyomi-all.iccftp-v14.1015.apk",
+    "lang": "all",
+    "code": 1015,
+    "version": "14.1015",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "ICC FTP",
+        "lang": "all",
+        "id": "84726193058274619",
+        "baseUrl": "http://10.16.100.244"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: InfoMedia",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.infomedia",
+    "apk": "aniyomi-all.infomedia-v14.1008.apk",
+    "lang": "all",
+    "code": 1008,
+    "version": "14.1008",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "InfoMedia",
+        "lang": "all",
+        "id": "3615736726452648083",
+        "baseUrl": "http://103.225.94.27"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Bijoy",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.jellyfinbijoy",
+    "apk": "aniyomi-all.jellyfinbijoy-v14.1004.apk",
+    "lang": "all",
+    "code": 1004,
+    "version": "14.1004",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Bijoy",
+        "lang": "all",
+        "id": "73658291047123456",
+        "baseUrl": "http://10.20.30.50"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Live Sports",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.livesports",
+    "apk": "aniyomi-all.livesports-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Live Sports",
+        "lang": "all",
+        "id": "8246513271928475192",
+        "baseUrl": "http://10.20.30.40"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Mango Live TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.mangolivetv",
+    "apk": "aniyomi-all.mangolivetv-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Mango Live TV",
+        "lang": "all",
+        "id": "8519283712345678910",
+        "baseUrl": "http://10.114.130.254"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Moviebox",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.moviebox",
+    "apk": "aniyomi-all.moviebox-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "MovieBox",
+        "lang": "all",
+        "id": "3508466391484419848",
+        "baseUrl": "https://moviebox.ph"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Nagordola",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.nagordola",
+    "apk": "aniyomi-all.nagordola-v14.1029.apk",
+    "lang": "all",
+    "code": 1029,
+    "version": "14.1029",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Nagordola",
+        "lang": "all",
+        "id": "5181466391484419845",
+        "baseUrl": "https://cdn.nagordola.com.bd"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Nepu",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
+    "apk": "aniyomi-all.nepu-v14.1067.apk",
+    "lang": "all",
+    "code": 1067,
+    "version": "14.1067",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Nepu",
+        "lang": "all",
+        "id": "5181466391484419855",
+        "baseUrl": "https://nepu.to"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: RoarZone",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.roarzone",
+    "apk": "aniyomi-all.roarzone-v14.1016.apk",
+    "lang": "all",
+    "code": 1016,
+    "version": "14.1016",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "RoarZone",
+        "lang": "all",
+        "id": "84769302158234568",
+        "baseUrl": "https://play.roarzone.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Roar zone tv",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.roarzonetv",
+    "apk": "aniyomi-all.roarzonetv-v14.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "14.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Roar zone tv",
+        "lang": "all",
+        "id": "84769302158234569",
+        "baseUrl": "https://tv.roarzone.net"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: Udvash",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.udvash",
+    "apk": "aniyomi-all.udvash-v14.22.apk",
+    "lang": "all",
+    "code": 22,
+    "version": "14.22",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Udvash",
+        "lang": "all",
+        "id": "5181466391484419846",
+        "baseUrl": "https://online.udvash-unmesh.com"
+      }
+    ]
+  }
+]
