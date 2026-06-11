@@ -491,23 +491,18 @@
   {
     "name": "Aniyomi: Udvash",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.udvash",
-    "apk": "eu.kanade.tachiyomi.animeextension.all.udvash-v14.23-c23.apk",
+    "apk": "aniyomi-all.udvash-v14.22.apk",
     "lang": "all",
-    "code": 23,
-    "version": "14.23",
+    "code": 22,
+    "version": "14.22",
     "nsfw": 0,
-    "hasReadme": 0,
-    "hasChangelog": 0,
-    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.udvash.png",
     "sources": [
       {
         "name": "Udvash",
         "lang": "all",
-        "id": 5181466391484419846,
+        "id": "5181466391484419846",
         "baseUrl": "https://online.udvash-unmesh.com"
       }
-    ],
-    "size": 61025,
-    "sha256": "3602af0cf467c358db9f15d989a7b783e044b52dcbf856fdfe5f5095a6622359"
+    ]
   }
 ]
