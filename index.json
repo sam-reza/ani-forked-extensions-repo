@@ -438,10 +438,10 @@
   {
     "name": "Aniyomi: Nepu",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
-    "apk": "aniyomi-all.nepu-v14.1080.apk",
+    "apk": "aniyomi-all.nepu-v14.1081.apk",
     "lang": "all",
-    "code": 1080,
-    "version": "14.1080",
+    "code": 1081,
+    "version": "14.1081",
     "nsfw": 0,
     "sources": [
       {
