@@ -453,6 +453,23 @@
     ]
   },
   {
+    "name": "Aniyomi: NetMirror",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
+    "apk": "aniyomi-all.netmirror-v14.1000.apk",
+    "lang": "all",
+    "code": 1000,
+    "version": "14.1000",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "NetMirror",
+        "lang": "all",
+        "id": "5181466391484419888",
+        "baseUrl": "https://net52.cc"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: RoarZone",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.roarzone",
     "apk": "eu.kanade.tachiyomi.animeextension.all.roarzone-v14.1016-c1016.apk",
