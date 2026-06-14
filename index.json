@@ -46,10 +46,10 @@
   {
     "name": "Aniyomi: AnimexOne",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animexone",
-    "apk": "aniyomi-all.animexone-v14.1000.apk",
+    "apk": "aniyomi-all.animexone-v14.1001.apk",
     "lang": "all",
-    "code": 1000,
-    "version": "14.1000",
+    "code": 1001,
+    "version": "14.1001",
     "nsfw": 0,
     "sources": [
       {
