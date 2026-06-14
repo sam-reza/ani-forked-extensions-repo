@@ -44,16 +44,16 @@
     "sha256": "cdf768158ba66afae81ddde2ee3ef52bda9b25a7ee77e92b0b1f58785095e394"
   },
   {
-    "name": "Aniyomi: AnimexOne",
-    "pkg": "eu.kanade.tachiyomi.animeextension.all.animexone",
-    "apk": "aniyomi-all.animexone-v14.1001.apk",
+    "name": "Aniyomi: Animex",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.animex",
+    "apk": "aniyomi-all.animex-v14.1000.apk",
     "lang": "all",
-    "code": 1001,
-    "version": "14.1001",
+    "code": 1000,
+    "version": "14.1000",
     "nsfw": 0,
     "sources": [
       {
-        "name": "AnimexOne",
+        "name": "Animex",
         "lang": "all",
         "id": "7391826450193847201",
         "baseUrl": "https://animex.one"
