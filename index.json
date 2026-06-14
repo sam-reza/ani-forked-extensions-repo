@@ -455,10 +455,10 @@
   {
     "name": "Aniyomi: NetMirror",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
-    "apk": "aniyomi-all.netmirror-v14.1008.apk",
+    "apk": "aniyomi-all.netmirror-v14.1009.apk",
     "lang": "all",
-    "code": 1008,
-    "version": "14.1008",
+    "code": 1009,
+    "version": "14.1009",
     "nsfw": 0,
     "sources": [
       {
