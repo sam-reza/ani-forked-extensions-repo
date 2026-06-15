@@ -506,53 +506,53 @@
   {
     "name": "Aniyomi: NetMirror",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
-    "apk": "aniyomi-all.netmirror-v14.1022.apk",
+    "apk": "aniyomi-all.netmirror-v14.1023.apk",
     "lang": "all",
-    "code": 1022,
-    "version": "14.1022",
+    "code": 1023,
+    "version": "14.1023",
     "nsfw": 0,
     "sources": [
       {
         "name": "CNCVerse (Netflix)",
         "lang": "all",
         "id": "5181466391484419888",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Prime Video)",
         "lang": "all",
         "id": "5181466391484419889",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Hotstar)",
         "lang": "all",
         "id": "5181466391484419890",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Disney)",
         "lang": "all",
         "id": "5181466391484419891",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Marvel)",
         "lang": "all",
         "id": "5181466391484419892",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Star Wars)",
         "lang": "all",
         "id": "5181466391484419893",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       },
       {
         "name": "CNCVerse (Pixar)",
         "lang": "all",
         "id": "5181466391484419894",
-        "baseUrl": "https://net52.cc"
+        "baseUrl": "https://net11.cc"
       }
     ]
   },
