@@ -1,4 +1,4 @@
-# <p align="center"><img src="https://raw.githubusercontent.com/aniyomiorg/aniyomi/master/assets/logo.png" alt="Aniyomi Logo" width="80" height="80" /><br>SalmanBappi's Aniyomi Extensions</p>
+# <p align="center">Custom Extension Repository</p>
 
 <p align="center">
   <a href="https://github.com/salmanbappi/sb-extensions-source">
@@ -16,33 +16,33 @@
 </p>
 
 <p align="center">
-  A premium, fully-automated extension repository for <strong>Aniyomi</strong> and <strong>Anikku</strong>.<br>
-  Providing high-speed access to BDIX-based streaming services, local FTP servers, sports streams, and educational content.
+  A premium, fully-automated repository for custom app extensions.<br>
+  Providing secure and high-speed access to a collection of media extensions and content sources.
 </p>
 
 ---
 
 ## 📲 Setup Guide
 
-Adding this repository to your app is quick and easy. Follow these simple steps:
+Adding this repository to your app is quick and easy:
 
 ```mermaid
 graph TD
-    A[Open Aniyomi / Anikku] --> B[Go to Settings > Browse]
+    A[Open Application] --> B[Go to Settings > Browse]
     B --> C[Select Extension Repositories]
     C --> D[Tap Add and enter Repository URL]
-    D --> E[Install extensions from the Anime tab!]
+    D --> E[Install extensions from the browse tab]
     style A fill:#7c3aed,stroke:#2563eb,stroke-width:2px,color:#fff
     style E fill:#10b981,stroke:#059669,stroke-width:2px,color:#fff
 ```
 
-1. Open **Aniyomi** or **Anikku** on your device.
+1. Open the application on your device.
 2. Go to **Settings** ➔ **Browse** ➔ **Extension repositories**.
 3. Tap **Add** and paste the following repository index URL:
    ```text
    https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/index.min.json
    ```
-4. Navigate back to the **Extensions** tab under the **Anime** category to view and install all available extensions.
+4. Navigate to the extensions section to view and install all available extensions.
 
 ---
 
@@ -69,12 +69,8 @@ Have questions, suggestions, or need help setting up? Join the community on Disc
 | **Source Monorepo** | [salmanbappi/sb-extensions-source](https://github.com/salmanbappi/sb-extensions-source) |
 | **Repository Index** | [salmanbappi/extensions-repo](https://github.com/salmanbappi/extensions-repo) |
 | **Automation** | Rebuilt instantly via **GitHub Actions** workflows |
-| **Signing Key Fingerprint** | `c7ebe223044970f2f9738f600dc25c180d3ed03994e088aaf5709338c57b93af` |
-
-### 🔒 Security & Signing
-All extensions provided by this repository are built, packaged, and signed securely. Verify the fingerprint of any installed package against the official signature fingerprint listed above to guarantee the authenticity and integrity of your downloads.
 
 ---
 
 ## ⚙️ Maintenance & Updates
-This repository is automatically updated whenever new extension versions are compiled in the source monorepo. The CI/CD pipelines automate the APK extraction, package name mapping, SHA-256 calculation, and repository metadata regeneration to ensure you always receive the latest releases.
+This repository is automatically updated whenever new extension versions are compiled in the source monorepo. The CI/CD pipelines automate the extraction, index mapping, and repository metadata regeneration to ensure you always receive the latest releases.
