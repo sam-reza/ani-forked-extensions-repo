@@ -428,10 +428,10 @@
   {
     "name": "Aniyomi: Moviebox",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.moviebox",
-    "apk": "aniyomi-all.moviebox-v14.1124.apk",
+    "apk": "aniyomi-all.moviebox-v14.1125.apk",
     "lang": "all",
-    "code": 1124,
-    "version": "14.1124",
+    "code": 1125,
+    "version": "14.1125",
     "nsfw": 0,
     "sources": [
       {
