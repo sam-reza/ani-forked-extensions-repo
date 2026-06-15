@@ -426,26 +426,21 @@
     "sha256": "942c37f6b929d341941f58b47262c8d4d36dea02b2a89acf98046ea1531a569a"
   },
   {
-    "name": "eu.kanade.tachiyomi.animeextension.all.moviebox",
+    "name": "Aniyomi: Moviebox",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.moviebox",
-    "apk": "eu.kanade.tachiyomi.animeextension.all.moviebox-v14.1121-c1121.apk",
+    "apk": "aniyomi-all.moviebox-v14.1124.apk",
     "lang": "all",
-    "code": 1121,
-    "version": "14.1121",
+    "code": 1124,
+    "version": "14.1124",
     "nsfw": 0,
-    "hasReadme": 0,
-    "hasChangelog": 0,
-    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.moviebox.png",
     "sources": [
       {
         "name": "MovieBox",
         "lang": "all",
-        "id": 3508466391484419848,
+        "id": "3508466391484419848",
         "baseUrl": "https://moviebox.ph"
       }
-    ],
-    "size": 271935,
-    "sha256": "3c6cf9bdf66f2636d809eda1e63bb290c7fe3f7cee8b3ebc1344346c6b373657"
+    ]
   },
   {
     "name": "Aniyomi: Movix",
