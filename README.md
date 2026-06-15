@@ -48,16 +48,12 @@ graph TD
 
 ## 💬 Community & Support
 
-Have questions, suggestions, or need help setting up? Join the community on Discord to get real-time updates and support:
+Have questions, suggestions, or need help setting up? Join our Discord server to connect with the community and get support:
 
 <p align="center">
   <a href="https://discord.gg/fmEaAQDa3z">
-    <img src="https://invidget.glitch.me/fmEaAQDa3z" alt="Discord Server Invite" />
+    <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server" />
   </a>
-</p>
-
-<p align="center">
-  👉 <strong><a href="https://discord.gg/fmEaAQDa3z">Join the Discord Server</a></strong> 👈
 </p>
 
 ---
