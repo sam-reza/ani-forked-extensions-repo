@@ -445,10 +445,10 @@
   {
     "name": "Aniyomi: Movix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.movix",
-    "apk": "aniyomi-all.movix-v14.1003.apk",
+    "apk": "aniyomi-all.movix-v14.1004.apk",
     "lang": "all",
-    "code": 1003,
-    "version": "14.1003",
+    "code": 1004,
+    "version": "14.1004",
     "nsfw": 0,
     "sources": [
       {
