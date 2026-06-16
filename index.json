@@ -122,26 +122,21 @@
     "sha256": "31b14c13f04902950709a77a55ca4a55fefb833bdaf5229ad8499638faaf94c0"
   },
   {
-    "name": "Aniyomi: Cineplex BD",
+    "name": "Aniyomi: Cineplexbd",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.cineplexbd",
-    "apk": "eu.kanade.tachiyomi.animeextension.all.cineplexbd-v14.1039-c1039.apk",
+    "apk": "aniyomi-all.cineplexbd-v14.2.apk",
     "lang": "all",
-    "code": 1039,
-    "version": "14.1039",
+    "code": 2,
+    "version": "14.2",
     "nsfw": 0,
-    "hasReadme": 0,
-    "hasChangelog": 0,
-    "icon": "https://raw.githubusercontent.com/salmanbappi/extensions-repo/main/icon/eu.kanade.tachiyomi.animeextension.all.cineplexbd.png",
     "sources": [
       {
         "name": "Cineplex BD",
         "lang": "all",
-        "id": 5181466391484419848,
+        "id": "5181466391484419848",
         "baseUrl": "http://cineplexbd.net"
       }
-    ],
-    "size": 138585,
-    "sha256": "d03fc10b0e5bf97d8db7ca8190004aa41bca9c7e496e3e638914b1a80d2fcb2b"
+    ]
   },
   {
     "name": "Aniyomi: Dflix",
