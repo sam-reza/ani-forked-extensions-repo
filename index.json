@@ -532,10 +532,10 @@
   {
     "name": "Aniyomi: Seanime",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.seanime",
-    "apk": "aniyomi-all.seanime-v16.4.apk",
+    "apk": "aniyomi-all.seanime-v16.5.apk",
     "lang": "all",
-    "code": 4,
-    "version": "16.4",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 0,
     "sources": [
       {
