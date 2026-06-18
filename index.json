@@ -104,10 +104,10 @@
   {
     "name": "Aniyomi: Cineplexbd",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.cineplexbd",
-    "apk": "aniyomi-all.cineplexbd-v16.1044.apk",
+    "apk": "aniyomi-all.cineplexbd-v16.1045.apk",
     "lang": "all",
-    "code": 1044,
-    "version": "16.1044",
+    "code": 1045,
+    "version": "16.1045",
     "nsfw": 0,
     "sources": [
       {
@@ -428,10 +428,10 @@
   {
     "name": "Aniyomi: Nepu",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
-    "apk": "aniyomi-all.nepu-v16.1111.apk",
+    "apk": "aniyomi-all.nepu-v16.1112.apk",
     "lang": "all",
-    "code": 1111,
-    "version": "16.1111",
+    "code": 1112,
+    "version": "16.1112",
     "nsfw": 0,
     "sources": [
       {
