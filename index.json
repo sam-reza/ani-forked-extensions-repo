@@ -600,10 +600,10 @@
   {
     "name": "Aniyomi: AllAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.allanime",
-    "apk": "aniyomi-en.allanime-v14.58.apk",
+    "apk": "aniyomi-en.allanime-v16.57.apk",
     "lang": "en",
-    "code": 58,
-    "version": "14.58",
+    "code": 57,
+    "version": "16.57",
     "nsfw": 0,
     "sources": [
       {
@@ -617,10 +617,10 @@
   {
     "name": "Aniyomi: AnimePahe",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
-    "apk": "aniyomi-en.animepahe-v14.44.apk",
+    "apk": "aniyomi-en.animepahe-v16.44.apk",
     "lang": "en",
     "code": 44,
-    "version": "14.44",
+    "version": "16.44",
     "nsfw": 0,
     "sources": [
       {
