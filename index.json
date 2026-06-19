@@ -104,10 +104,10 @@
   {
     "name": "Aniyomi: Cineplexbd",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.cineplexbd",
-    "apk": "aniyomi-all.cineplexbd-v16.1047.apk",
+    "apk": "aniyomi-all.cineplexbd-v16.1048.apk",
     "lang": "all",
-    "code": 1047,
-    "version": "16.1047",
+    "code": 1048,
+    "version": "16.1048",
     "nsfw": 0,
     "sources": [
       {
