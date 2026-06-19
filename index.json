@@ -596,5 +596,39 @@
         "baseUrl": "https://online.udvash-unmesh.com"
       }
     ]
+  },
+  {
+    "name": "Aniyomi: AllAnime",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.allanime",
+    "apk": "aniyomi-en.allanime-v14.58.apk",
+    "lang": "en",
+    "code": 58,
+    "version": "14.58",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "AllAnime",
+        "lang": "en",
+        "id": "4709139914729853090",
+        "baseUrl": "https://allmanga.to/anime"
+      }
+    ]
+  },
+  {
+    "name": "Aniyomi: AnimePahe",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
+    "apk": "aniyomi-en.animepahe-v14.44.apk",
+    "lang": "en",
+    "code": 44,
+    "version": "14.44",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "AnimePahe",
+        "lang": "en",
+        "id": "9163675745699695675",
+        "baseUrl": "https://animepahe.pw"
+      }
+    ]
   }
 ]
