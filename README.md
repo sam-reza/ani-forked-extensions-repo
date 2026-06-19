@@ -7,7 +7,7 @@
   <a href="https://github.com/salmanbappi/extensions-repo">
     <img src="https://img.shields.io/badge/dynamic/json?query=count&label=Views&color=7c3aed&style=for-the-badge&url=https%3A%2F%2Fapi.counterapi.dev%2Fv1%2Fsalmanbappi%2Fextensions-repo%2Fup" alt="Repository Views" />
   </a>
-  <a href="https://discord.gg/fmEaAQDa3z">
+  <a href="https://discord.gg/G6g4vBmcXp">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://github.com/salmanbappi/extensions-repo/actions/workflows/update.yml">
@@ -51,7 +51,7 @@ graph TD
 Have questions, suggestions, or need help setting up? Join our Discord server to connect with the community and get support:
 
 <p align="center">
-  <a href="https://discord.gg/fmEaAQDa3z">
+  <a href="https://discord.gg/G6g4vBmcXp">
     <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server" />
   </a>
 </p>
