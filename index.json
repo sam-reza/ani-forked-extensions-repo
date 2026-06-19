@@ -615,6 +615,23 @@
     ]
   },
   {
+    "name": "Aniyomi: AniDB",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
+    "apk": "aniyomi-en.anidb-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "AniDB",
+        "lang": "en",
+        "id": "3556703948634317295",
+        "baseUrl": "https://anidb.app"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: AnimePahe",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
     "apk": "aniyomi-en.animepahe-v16.44.apk",
