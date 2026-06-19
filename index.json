@@ -249,6 +249,23 @@
     ]
   },
   {
+    "name": "Aniyomi: 4KHDHub",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
+    "apk": "aniyomi-all.fourkhdhub-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "4KHDHub",
+        "lang": "all",
+        "id": "1358941295719324683",
+        "baseUrl": "https://4khdhub.one"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: FtpBd",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.ftpbd",
     "apk": "aniyomi-all.ftpbd-v16.1351.apk",
