@@ -53,10 +53,10 @@
   {
     "name": "Aniyomi: Animex",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animex",
-    "apk": "aniyomi-all.animex-v16.1015.apk",
+    "apk": "aniyomi-all.animex-v16.1016.apk",
     "lang": "all",
-    "code": 1015,
-    "version": "16.1015",
+    "code": 1016,
+    "version": "16.1016",
     "nsfw": 0,
     "sources": [
       {
@@ -70,10 +70,10 @@
   {
     "name": "Aniyomi: Anivix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anivix",
-    "apk": "aniyomi-all.anivix-v16.1002.apk",
+    "apk": "aniyomi-all.anivix-v16.1003.apk",
     "lang": "all",
-    "code": 1002,
-    "version": "16.1002",
+    "code": 1003,
+    "version": "16.1003",
     "nsfw": 0,
     "sources": [
       {
@@ -428,10 +428,10 @@
   {
     "name": "Aniyomi: Movix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.movix",
-    "apk": "aniyomi-all.movix-v16.1008.apk",
+    "apk": "aniyomi-all.movix-v16.1009.apk",
     "lang": "all",
-    "code": 1008,
-    "version": "16.1008",
+    "code": 1009,
+    "version": "16.1009",
     "nsfw": 0,
     "sources": [
       {
