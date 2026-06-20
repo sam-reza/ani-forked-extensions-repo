@@ -53,10 +53,10 @@
   {
     "name": "Aniyomi: Animex",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animex",
-    "apk": "aniyomi-all.animex-v16.1026.apk",
+    "apk": "aniyomi-all.animex-v16.1027.apk",
     "lang": "all",
-    "code": 1026,
-    "version": "16.1026",
+    "code": 1027,
+    "version": "16.1027",
     "nsfw": 0,
     "sources": [
       {
