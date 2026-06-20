@@ -462,10 +462,10 @@
   {
     "name": "Aniyomi: Nepu",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
-    "apk": "aniyomi-all.nepu-v16.1123.apk",
+    "apk": "aniyomi-all.nepu-v16.1124.apk",
     "lang": "all",
-    "code": 1123,
-    "version": "16.1123",
+    "code": 1124,
+    "version": "16.1124",
     "nsfw": 0,
     "sources": [
       {
