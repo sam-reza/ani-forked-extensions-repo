@@ -53,10 +53,10 @@
   {
     "name": "Aniyomi: Animex",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animex",
-    "apk": "aniyomi-all.animex-v16.1033.apk",
+    "apk": "aniyomi-all.animex-v16.1034.apk",
     "lang": "all",
-    "code": 1033,
-    "version": "16.1033",
+    "code": 1034,
+    "version": "16.1034",
     "nsfw": 0,
     "sources": [
       {
@@ -70,10 +70,10 @@
   {
     "name": "Aniyomi: Anivix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anivix",
-    "apk": "aniyomi-all.anivix-v16.1006.apk",
+    "apk": "aniyomi-all.anivix-v16.1007.apk",
     "lang": "all",
-    "code": 1006,
-    "version": "16.1006",
+    "code": 1007,
+    "version": "16.1007",
     "nsfw": 0,
     "sources": [
       {
@@ -428,10 +428,10 @@
   {
     "name": "Aniyomi: Movix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.movix",
-    "apk": "aniyomi-all.movix-v16.1012.apk",
+    "apk": "aniyomi-all.movix-v16.1013.apk",
     "lang": "all",
-    "code": 1012,
-    "version": "16.1012",
+    "code": 1013,
+    "version": "16.1013",
     "nsfw": 0,
     "sources": [
       {
@@ -462,10 +462,10 @@
   {
     "name": "Aniyomi: Nepu",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
-    "apk": "aniyomi-all.nepu-v16.1131.apk",
+    "apk": "aniyomi-all.nepu-v16.1132.apk",
     "lang": "all",
-    "code": 1131,
-    "version": "16.1131",
+    "code": 1132,
+    "version": "16.1132",
     "nsfw": 0,
     "sources": [
       {
@@ -479,10 +479,10 @@
   {
     "name": "Aniyomi: NetMirror",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
-    "apk": "aniyomi-all.netmirror-v16.1029.apk",
+    "apk": "aniyomi-all.netmirror-v16.1030.apk",
     "lang": "all",
-    "code": 1029,
-    "version": "16.1029",
+    "code": 1030,
+    "version": "16.1030",
     "nsfw": 0,
     "sources": [
       {
@@ -617,10 +617,10 @@
   {
     "name": "Aniyomi: AniDB",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
-    "apk": "aniyomi-en.anidb-v16.4.apk",
+    "apk": "aniyomi-en.anidb-v16.5.apk",
     "lang": "en",
-    "code": 4,
-    "version": "16.4",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 0,
     "sources": [
       {
