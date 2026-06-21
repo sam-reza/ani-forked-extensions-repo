@@ -53,10 +53,10 @@
   {
     "name": "Aniyomi: Animex",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.animex",
-    "apk": "aniyomi-all.animex-v16.1036.apk",
+    "apk": "aniyomi-all.animex-v16.1037.apk",
     "lang": "all",
-    "code": 1036,
-    "version": "16.1036",
+    "code": 1037,
+    "version": "16.1037",
     "nsfw": 0,
     "sources": [
       {
@@ -70,10 +70,10 @@
   {
     "name": "Aniyomi: Anivix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anivix",
-    "apk": "aniyomi-all.anivix-v16.1008.apk",
+    "apk": "aniyomi-all.anivix-v16.1009.apk",
     "lang": "all",
-    "code": 1008,
-    "version": "16.1008",
+    "code": 1009,
+    "version": "16.1009",
     "nsfw": 0,
     "sources": [
       {
@@ -428,10 +428,10 @@
   {
     "name": "Aniyomi: Movix",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.movix",
-    "apk": "aniyomi-all.movix-v16.1014.apk",
+    "apk": "aniyomi-all.movix-v16.1015.apk",
     "lang": "all",
-    "code": 1014,
-    "version": "16.1014",
+    "code": 1015,
+    "version": "16.1015",
     "nsfw": 0,
     "sources": [
       {
@@ -462,10 +462,10 @@
   {
     "name": "Aniyomi: Nepu",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.nepu",
-    "apk": "aniyomi-all.nepu-v16.1132.apk",
+    "apk": "aniyomi-all.nepu-v16.1136.apk",
     "lang": "all",
-    "code": 1132,
-    "version": "16.1132",
+    "code": 1136,
+    "version": "16.1136",
     "nsfw": 0,
     "sources": [
       {
@@ -479,10 +479,10 @@
   {
     "name": "Aniyomi: NetMirror",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.netmirror",
-    "apk": "aniyomi-all.netmirror-v16.1031.apk",
+    "apk": "aniyomi-all.netmirror-v16.1032.apk",
     "lang": "all",
-    "code": 1031,
-    "version": "16.1031",
+    "code": 1032,
+    "version": "16.1032",
     "nsfw": 0,
     "sources": [
       {
@@ -600,10 +600,10 @@
   {
     "name": "Aniyomi: AllAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.allanime",
-    "apk": "aniyomi-en.allanime-v16.59.apk",
+    "apk": "aniyomi-en.allanime-v16.61.apk",
     "lang": "en",
-    "code": 59,
-    "version": "16.59",
+    "code": 61,
+    "version": "16.61",
     "nsfw": 0,
     "sources": [
       {
@@ -617,10 +617,10 @@
   {
     "name": "Aniyomi: AniDB",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
-    "apk": "aniyomi-en.anidb-v16.6.apk",
+    "apk": "aniyomi-en.anidb-v16.7.apk",
     "lang": "en",
-    "code": 6,
-    "version": "16.6",
+    "code": 7,
+    "version": "16.7",
     "nsfw": 0,
     "sources": [
       {
@@ -634,10 +634,10 @@
   {
     "name": "Aniyomi: AnimePahe",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
-    "apk": "aniyomi-en.animepahe-v16.45.apk",
+    "apk": "aniyomi-en.animepahe-v16.46.apk",
     "lang": "en",
-    "code": 45,
-    "version": "16.45",
+    "code": 46,
+    "version": "16.46",
     "nsfw": 0,
     "sources": [
       {
