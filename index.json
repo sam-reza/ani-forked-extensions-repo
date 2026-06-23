@@ -119,6 +119,23 @@
     ]
   },
   {
+    "name": "Castle TV",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
+    "apk": "aniyomi-all.castletv-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Castle TV",
+        "lang": "all",
+        "id": "2505380552862183475",
+        "baseUrl": "https://api.hlowb.com"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Cineplexbd",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.cineplexbd",
     "apk": "aniyomi-all.cineplexbd-v16.1048.apk",
