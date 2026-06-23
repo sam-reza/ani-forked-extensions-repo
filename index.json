@@ -121,10 +121,10 @@
   {
     "name": "Castle TV",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.castletv",
-    "apk": "aniyomi-all.castletv-v16.1.apk",
+    "apk": "aniyomi-all.castletv-v16.2.apk",
     "lang": "all",
-    "code": 1,
-    "version": "16.1",
+    "code": 2,
+    "version": "16.2",
     "nsfw": 0,
     "sources": [
       {
