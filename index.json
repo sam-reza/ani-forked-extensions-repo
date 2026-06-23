@@ -617,10 +617,10 @@
   {
     "name": "Aniyomi: AniDB",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anidb",
-    "apk": "aniyomi-en.anidb-v16.7.apk",
+    "apk": "aniyomi-en.anidb-v16.8.apk",
     "lang": "en",
-    "code": 7,
-    "version": "16.7",
+    "code": 8,
+    "version": "16.8",
     "nsfw": 0,
     "sources": [
       {
