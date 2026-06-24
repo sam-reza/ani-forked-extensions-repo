@@ -664,5 +664,22 @@
         "baseUrl": "https://animepahe.pw"
       }
     ]
+  },
+  {
+    "name": "Aniyomi: ReAnime",
+    "pkg": "eu.kanade.tachiyomi.animeextension.es.reanime",
+    "apk": "aniyomi-es.reanime-v16.1.apk",
+    "lang": "es",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "ReAnime",
+        "lang": "es",
+        "id": "247682716247715118",
+        "baseUrl": "https://reanime.to"
+      }
+    ]
   }
 ]
