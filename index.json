@@ -36,10 +36,10 @@
   {
     "name": "Anikoto",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anikoto",
-    "apk": "aniyomi-all.anikoto-v16.11.apk",
+    "apk": "aniyomi-all.anikoto-v16.12.apk",
     "lang": "all",
-    "code": 11,
-    "version": "16.11",
+    "code": 12,
+    "version": "16.12",
     "nsfw": 0,
     "sources": [
       {
