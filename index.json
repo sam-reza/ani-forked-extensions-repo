@@ -668,10 +668,10 @@
   {
     "name": "Aniyomi: ReAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.reanime",
-    "apk": "aniyomi-en.reanime-v16.13.apk",
+    "apk": "aniyomi-en.reanime-v16.14.apk",
     "lang": "en",
-    "code": 13,
-    "version": "16.13",
+    "code": 14,
+    "version": "16.14",
     "nsfw": 0,
     "sources": [
       {
