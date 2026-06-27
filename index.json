@@ -36,17 +36,17 @@
   {
     "name": "Anikoto",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.anikoto",
-    "apk": "aniyomi-all.anikoto-v16.22.apk",
+    "apk": "aniyomi-all.anikoto-v16.23.apk",
     "lang": "all",
-    "code": 22,
-    "version": "16.22",
+    "code": 23,
+    "version": "16.23",
     "nsfw": 0,
     "sources": [
       {
         "name": "Anikoto",
         "lang": "all",
         "id": "6307843123091083312",
-        "baseUrl": "https://anikototv.to"
+        "baseUrl": "https://anixtv.me"
       }
     ]
   },
