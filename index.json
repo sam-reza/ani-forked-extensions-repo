@@ -666,6 +666,23 @@
     ]
   },
   {
+    "name": "Aniyomi: AniNeko",
+    "pkg": "eu.kanade.tachiyomi.animeextension.en.anineko",
+    "apk": "aniyomi-en.anineko-v16.1.apk",
+    "lang": "en",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "AniNeko",
+        "lang": "en",
+        "id": "1578760449259207021",
+        "baseUrl": "https://anineko.to"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: ReAnime",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.reanime",
     "apk": "aniyomi-en.reanime-v16.16.apk",
