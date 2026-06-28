@@ -668,10 +668,10 @@
   {
     "name": "Aniyomi: AniNeko",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anineko",
-    "apk": "aniyomi-en.anineko-v16.1.apk",
+    "apk": "aniyomi-en.anineko-v16.3.apk",
     "lang": "en",
-    "code": 1,
-    "version": "16.1",
+    "code": 3,
+    "version": "16.3",
     "nsfw": 0,
     "sources": [
       {
