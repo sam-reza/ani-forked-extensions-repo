@@ -608,7 +608,7 @@
     "sources": [
       {
         "name": "Toonhub4u",
-        "lang": "multi",
+        "lang": "all",
         "id": "5182749372810482937",
         "baseUrl": "https://toonhub4u.co"
       }
