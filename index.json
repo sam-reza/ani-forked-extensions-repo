@@ -598,6 +598,23 @@
     ]
   },
   {
+    "name": "Aniyomi: Toonhub4u",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.toonhub4u",
+    "apk": "aniyomi-all.toonhub4u-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Toonhub4u",
+        "lang": "multi",
+        "id": "5182749372810482937",
+        "baseUrl": "https://toonhub4u.co"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: Udvash",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.udvash",
     "apk": "aniyomi-all.udvash-v16.24.apk",
