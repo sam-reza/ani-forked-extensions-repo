@@ -2,10 +2,10 @@
   {
     "name": "Aniyomi: AgniSYS",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.agnisys",
-    "apk": "aniyomi-all.agnisys-v16.11005.apk",
+    "apk": "aniyomi-all.agnisys-v16.11007.apk",
     "lang": "all",
-    "code": 11005,
-    "version": "16.11005",
+    "code": 11007,
+    "version": "16.11007",
     "nsfw": 0,
     "sources": [
       {
