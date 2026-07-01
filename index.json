@@ -702,10 +702,10 @@
   {
     "name": "Aniyomi: Anitusk",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.anitusk",
-    "apk": "aniyomi-en.anitusk-v16.10.apk",
+    "apk": "aniyomi-en.anitusk-v16.11.apk",
     "lang": "en",
-    "code": 10,
-    "version": "16.10",
+    "code": 11,
+    "version": "16.11",
     "nsfw": 0,
     "sources": [
       {
