@@ -600,10 +600,10 @@
   {
     "name": "Aniyomi: Toonhub4u",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.toonhub4u",
-    "apk": "aniyomi-all.toonhub4u-v16.6.apk",
+    "apk": "aniyomi-all.toonhub4u-v16.7.apk",
     "lang": "all",
-    "code": 6,
-    "version": "16.6",
+    "code": 7,
+    "version": "16.7",
     "nsfw": 0,
     "sources": [
       {
