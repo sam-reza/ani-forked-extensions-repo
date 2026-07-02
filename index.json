@@ -668,10 +668,10 @@
   {
     "name": "Aniyomi: AnimePahe",
     "pkg": "eu.kanade.tachiyomi.animeextension.en.animepahe",
-    "apk": "aniyomi-en.animepahe-v16.57.apk",
+    "apk": "aniyomi-en.animepahe-v16.58.apk",
     "lang": "en",
-    "code": 57,
-    "version": "16.57",
+    "code": 58,
+    "version": "16.58",
     "nsfw": 0,
     "sources": [
       {
