@@ -285,10 +285,10 @@
   {
     "name": "Aniyomi: Fojik",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.fojik",
-    "apk": "aniyomi-all.fojik-v16.4.apk",
+    "apk": "aniyomi-all.fojik-v16.5.apk",
     "lang": "all",
-    "code": 4,
-    "version": "16.4",
+    "code": 5,
+    "version": "16.5",
     "nsfw": 0,
     "sources": [
       {
