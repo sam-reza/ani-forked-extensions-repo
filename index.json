@@ -283,6 +283,23 @@
     ]
   },
   {
+    "name": "Aniyomi: Fojik",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.fojik",
+    "apk": "aniyomi-all.fojik-v16.1.apk",
+    "lang": "all",
+    "code": 1,
+    "version": "16.1",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Fojik",
+        "lang": "all",
+        "id": "859473620158291034",
+        "baseUrl": "https://fojik.com"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: 4KHDHub",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.fourkhdhub",
     "apk": "aniyomi-all.fourkhdhub-v16.5.apk",
