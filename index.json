@@ -564,6 +564,23 @@
     ]
   },
   {
+    "name": "Aniyomi: Nowhdtime",
+    "pkg": "eu.kanade.tachiyomi.animeextension.all.nowhdtime",
+    "apk": "aniyomi-all.nowhdtime-v16.3.apk",
+    "lang": "all",
+    "code": 3,
+    "version": "16.3",
+    "nsfw": 0,
+    "sources": [
+      {
+        "name": "Nowhdtime",
+        "lang": "all",
+        "id": "673928172938476251",
+        "baseUrl": "https://nowhdtime.com.bd"
+      }
+    ]
+  },
+  {
     "name": "Aniyomi: RoarZone",
     "pkg": "eu.kanade.tachiyomi.animeextension.all.roarzone",
     "apk": "aniyomi-all.roarzone-v16.1016.apk",
